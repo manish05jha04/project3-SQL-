@@ -26,6 +26,7 @@ Calculated time range of data in days, months and years
 10.Found store type with maximum sales by value and quantity
 11.Identified categories where average revenue is above overall average
 12.Calculated revenue from customers aged 25 to 35 years in last 30 days
+13.Which store type sells the maximum product ,by value and by quantity
 # Key Insights Found
 Flagship stores generated highest revenue in Electronics and Clothing
 Male customers were dominant buyers in Electronics category
