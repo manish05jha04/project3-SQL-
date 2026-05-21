@@ -7,6 +7,9 @@ Analyzed retail store transaction data to track customer behavior, purchases and
 # Dataset
 .3 Tables: Customer, Transactions, prod_cat_info
 .Key Columns: customer_id, DOB, Gender, city_code, tran_date, total_amt, Store_type, prod_cat, prod_subcat
+# Relationship diagram
+<img width="270" height="122" alt="image" src="https://github.com/user-attachments/assets/ccf54ebc-ba32-4e9f-8fa5-7e628672a239" />
+
 ## Analysis Performed
 # Data Preparation
 Counted total rows in each table
